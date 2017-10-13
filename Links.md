@@ -1,1 +1,2 @@
 * Motorsteuerung (via Arduino): [https://www.heise.de/select/make/2016/6/1482398401198797](https://www.heise.de/select/make/2016/6/1482398401198797)
+* Arduino mit Rasperry Pi verbinden: [https://tutorials-raspberrypi.de/arduino-raspberry-pi-miteinander-kommunizieren-lassen/](https://tutorials-raspberrypi.de/arduino-raspberry-pi-miteinander-kommunizieren-lassen/)
